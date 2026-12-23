@@ -15,10 +15,10 @@
     "welcome": "Ciao, {name}!",
     "loading": "Caricamento dell'invito…",
     "invitationSearch": "Trova il tuo invito",
-    "missingCode": "Manca il codice dell'invito.",
+    "missingCode": "Vi preghiamo di inserire il codice presente sul vostro invito.",
     "notFound": "Invito non trovato",
     "checkLink": "Controlla il link del tuo invito.",
-    "enterCode": "Inserisci il codice dell'invito",
+    "enterCode": "Inserire il codice dell'invito qui sotto",
     "submitCode": "Apri l'invito",
     "backToSite": "Torna al sito",
     "guestLimit": "Questo invito include {count} persone.",
@@ -56,7 +56,7 @@
     "dressCodeQuestion": "È previsto un dress code?",
     "dressCodeReply": "Sì, vi chiediamo di scegliere un abbigliamento formale. Chiediamo alle donne di evitare il bianco e il rosso e agli uomini di indossare un completo o una giacca.",
     "kidsQuestion": "Possiamo portare i bambini?",
-    "kidsReply": "Adoriamo i vostri piccoli, ma per il giorno del matrimonio vi chiediamo di lasciarli a casa.",
+    "kidsReply": "Adoriamo i vostri piccoli, ma per il giorno del matrimonio vorremmo che tutti possano rilassarsi e festeggiare, specialmente i genitori, vi chiediamo quindi di lasciarli con i nonni. Per chi non ha alternative, ci sono alcune babysitter disponibili su richiesta tramite commento nella sezione RSVP.",
     "accommodationQuestion": "Ci sono camere disponibili per gli ospiti?",
     "accommodationReply": "Abbiamo riservato alcune camere all'Hotel Lido Seegarten. Se avete bisogno di una camera, indicatelo nella sezione RSVP del sito. Se avete già risposto, aggiornate la vostra risposta.",
     "parkingQuestion": "Dove possiamo parcheggiare?",
@@ -71,7 +71,7 @@
   "gifts": {
     "donateHint": "",
     "donateButton": "Grazie per il pensiero!",
-    "bankInfoIntro": "Grazie per aver pensato a noi! Ecco i nostri dati bancari:"
+    "bankInfoIntro": "La vostra presenza nel giorno del nostro matrimonio è il regalo più prezioso. Se desiderate dedicarci un pensiero, saremo felici di custodirlo nel progetto che ci sta più a cuore: l'arredo della nostra casa dei sogni."
   },
   "story": {
     "paragraph1": "Tutto è cominciato sei anni fa con un caffè. Francesco è entrato nel bar dove Lisa lavorava part-time mentre studiava e, diciamo così, ha trovato molto più di un buon caffè!",

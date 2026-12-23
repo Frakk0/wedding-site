@@ -15,10 +15,10 @@
     "welcome": "Welcome, {name}!",
     "loading": "Loading invitation...",
     "invitationSearch": "Find your invite",
-    "missingCode": "No invitation code was provided.",
+    "missingCode": "Please enter the code on your invitation.",
     "notFound": "Invitation not found",
     "checkLink": "Please check your invitation link.",
-    "enterCode": "Enter your invitation code",
+    "enterCode": "Please enter below your invitation code",
     "submitCode": "View invitation",
     "backToSite": "Back to main site",
     "guestLimit": "This invitation is for up to {count} guests.",
@@ -56,7 +56,7 @@
     "dressCodeQuestion": "Is there a dress code?",
     "dressCodeReply": "Yes, we kindly ask guests to dress in formal attire. For ladies please don't wear white or red, and for gentlemen please wear a suit or jacket.",
     "kidsQuestion": "Can we bring children?",
-    "kidsReply": "We love your little ones, but we kindly ask that you leave them at home for the wedding.",
+    "kidsReply": "We love your little ones, but since we'd love for the parents to fully enjoy the celebration, we kindly ask that you leave with their grandparents for the night. For those who have no alternative, there are some babysitters available on request from the RSVP page.",
     "accommodationQuestion": "Is there accommodation available?",
     "accommodationReply": "We have reserved a block of rooms at the Hotel Lido Seegarten, please mention your need in the rsvp page of this website and update your rsvp accordingly.",
     "parkingQuestion": "Is there parking available?",
@@ -72,7 +72,7 @@
   "gifts": {
     "donateHint": "",
     "donateButton": "Thank you for your thought",
-    "bankInfoIntro": "Thank you for thinking of us! Here are our bank details:"
+    "bankInfoIntro": "Your presence on our wedding day is the most precious gift of all. Should you wish to give us something more, we would be delighted to put it towards a project close to our hearts: furnishing our dream home."
   },
   "story": {
     "paragraph1": "It all started six years ago with a coffee. Francesco walked into the café where Lisa was working part-time during her studies, and let's just say he ended up getting a little more than he came for!",
