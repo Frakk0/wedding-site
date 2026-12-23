@@ -1,6 +1,9 @@
 import { initLanguage, setLanguage } from './i18n.js'
 import { initBee } from './bee.js'
 import { initSideBanner } from './parallax.js'
+import { initDebug } from './debug.js'
+
+initDebug()
 
 await initLanguage()
 

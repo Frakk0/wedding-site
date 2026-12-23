@@ -6,6 +6,7 @@ console.log('URL:', import.meta.env.VITE_SUPABASE_URL)
 import { initLanguage, setLanguage } from './i18n.js'
 import { initBee } from './bee.js'
 import { initSideBanner } from './parallax.js'
+import { initDebug } from './debug.js'
 
 import storyHtml from '../story.html?raw'
 import scheduleHtml from '../schedule.html?raw'
@@ -16,6 +17,8 @@ document.querySelector('#story').innerHTML = storyHtml
 document.querySelector('#schedule').innerHTML = scheduleHtml
 document.querySelector('#faq').innerHTML = faqHtml
 document.querySelector('#gifts').innerHTML = giftsHtml
+
+initDebug()
 
 await initLanguage()
 
@@ -51,40 +54,6 @@ const sectionObserver = new IntersectionObserver(
 document
   .querySelectorAll('main section[id]')
   .forEach(section => sectionObserver.observe(section))
-
-const donationArea = document.querySelector('.donation-area')
-const donationButton = document.querySelector('#donation-button')
-const bankInfo = document.querySelector('#bank-info')
-
-if (donationArea && donationButton && bankInfo) {
-  let donationClicks = 0
-
-  donationButton.addEventListener('click', () => {
-    donationClicks += 1
-
-    if (donationClicks >= 3) {
-      bankInfo.hidden = false
-      donationButton.hidden = true
-      return
-    }
-
-    const halfWidth = donationButton.offsetWidth / 2
-    const halfHeight = donationButton.offsetHeight / 2
-
-    const maxLeft = Math.max(donationArea.clientWidth - halfWidth, halfWidth)
-    const maxTop = Math.max(donationArea.clientHeight - halfHeight, halfHeight)
-
-    const randomLeft = halfWidth + Math.random() * (maxLeft - halfWidth)
-    const randomTop = halfHeight + Math.random() * (maxTop - halfHeight)
-    const randomRotation = Math.random() * 90 - 45
-    const randomScale = 0.85 + Math.random() * 0.5
-
-    donationButton.style.left = `${randomLeft}px`
-    donationButton.style.top = `${randomTop}px`
-    donationButton.style.transform =
-      `translate(-50%, -50%) rotate(${randomRotation}deg) scale(${randomScale})`
-  })
-}
 
 const countdownTarget = new Date(2027, 6, 16, 15, 30, 0).getTime()
 
