@@ -485,6 +485,17 @@ header .save-the-date span:first-child::after {
   object-fit: cover;
 }
 
+.dresscode-text {
+  max-width: 35rem;
+  margin: 1.5rem auto;
+  padding: 1.25rem;
+  border-radius: 0.5rem;
+  background: var(--color-card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-sizing: border-box;
+}
+
 .faq-list {
   max-width: 35rem;
   margin: 1.5rem auto;

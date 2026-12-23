@@ -1,19 +1,48 @@
-<h2 data-i18n="common.dresscode"></h2>
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="dresscode.title">Dress Code</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Cormorant+Garamond:wght@300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body data-parallax="off">
 
-<div class="story-layout">
-  <div class="story-text">
-    <p data-i18n="story.paragraph1"></p>
-    <p data-i18n="story.paragraph2"></p>
-    <p data-i18n="story.paragraph3"></p>
-    <p data-i18n="story.paragraph4"></p>
-  </div>
+  <header>
+    <nav>
+      <a href="index.html#home" data-i18n="common.home"></a>
+      <a href="index.html#story" data-i18n="common.story"></a>
+      <a href="index.html#schedule" data-i18n="common.schedule"></a>
+      <a href="index.html#faq" data-i18n="common.faq"></a>
+      <a href="index.html#gifts" data-i18n="common.gifts"></a>
+      <a class="active" aria-current="page" href="dresscode.html" data-i18n="dresscode.title"></a>
+      <a href="rsvp.html" data-i18n="common.rsvp"></a>
+    </nav>
 
-  <div class="story-photos">
-    <!-- <div class="image-placeholder">Add a photo from your story here</div> -->
-    <img class="photo" src="images/Story5.jpeg" alt="our story">
-    <!-- <div class="image-placeholder">Add a photo from your story here</div> -->
-    <img class="photo" src="images/Story6.jpeg" alt="our story">
-    <!-- <div class="image-placeholder">Add a photo from your story here</div> -->
-    <img class="photo" src="images/Story4.jpeg" alt="our story">
-  </div>
-</div>
+    <select id="language-selector" autocomplete="off" aria-label="Language">
+      <option value="it">🇮🇹 Italiano</option>
+      <option value="en">🇬🇧 English</option>
+      <option value="ru">🇷🇺 Русский</option>
+    </select>
+  </header>
+
+  <main>
+    <section id="dresscode">
+      <h1 data-i18n="dresscode.title"></h1>
+
+      <div class="dresscode-text">
+        <p data-i18n="dresscode.para1"></p>
+        <p data-i18n="dresscode.para2"></p>
+        <p data-i18n="dresscode.para3"></p>
+        <p data-i18n="dresscode.para4"></p>
+        <p data-i18n="dresscode.para5"></p>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/js/dresscode.js"></script>
+</body>
+</html>

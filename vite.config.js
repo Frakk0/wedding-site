@@ -7,6 +7,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(import.meta.dirname, 'index.html'),
+        dresscode: resolve(import.meta.dirname, 'dresscode.html'),
         rsvp: resolve(import.meta.dirname, 'rsvp.html'),
       },
     },

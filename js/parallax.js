@@ -1,3 +1,4 @@
+// Add data-parallax="off" to a page's <body> to keep the banner still on scroll.
 export function initSideBanner() {
   const banner = document.createElement('img')
   banner.src = `${import.meta.env.BASE_URL}images/SideBanner_long_v4.png`
@@ -14,6 +15,10 @@ export function initSideBanner() {
 
   positionBelowHeader()
   window.addEventListener('resize', positionBelowHeader)
+
+  if (document.body.dataset.parallax === 'off') {
+    return
+  }
 
   let ticking = false
 

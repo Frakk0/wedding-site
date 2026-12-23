@@ -2,11 +2,11 @@
   "common": {
     "title": "Lisa & Franci",
     "home": "Home",
-    "schedule": "Schedule & Location",
+    "schedule": "Schedule",
     "rsvp": "RSVP",
     "faq": "FAQ",
     "gifts": "Gifts",
-    "story": "Our Story 🤍",
+    "story": "Our Story",
     "saveTheDateLabel": "Save the date",
     "saveTheDateValue": "16.07.27"
   },
@@ -21,7 +21,7 @@
     "enterCode": "Enter your invitation code",
     "submitCode": "View invitation",
     "backToSite": "Back to main site",
-    "guestLimit": "Your invitation is for up to {count} guests.",
+    "guestLimit": "This invitation is for up to {count} guests.",
     "attending": "Will you be joining us?",
     "yes": "Yes, happily!",
     "no": "Unfortunately not",
@@ -82,10 +82,10 @@
   },
   "dresscode": {
     "title": "Dress Code",
-    "para1": "Il nostro desiderio più grande è che, in questo giorno così speciale, ognuno di voi possa sentirsi a proprio agio, bello e soprattutto sé stesso.",
-    "para2":"Per celebrare insieme questo momento, e nel rispetto della cerimonia in chiesa, vi chiediamo di scegliere un abbigliamento formale: un abito da cocktail per le donne e giacca e cravatta per gli uomini.",
-    "para3":"Ci piacerebbe che indossaste i colori che più vi piacciono, quelli che vi fanno sentire bene e vi valorizzano. Vi chiediamo soltanto una piccola attenzione: evitare colori particolarmente accesi e le tonalità fluorescenti.",
-    "para4":"Qui sotto abbiamo raccolto alcuni colori che ci piacciono particolarmente e che immaginiamo bene per questa giornata.Prendeteli come un'ispirazione, non come una regola! Non è necessario scegliere uno di questi colori: sentitevi liberi di trovare quello che più vi rappresenta.",
-    "para5":"Alla fine, ciò che conta davvero per noi è avervi accanto e condividere questa giornata con voi. 🤍"
+    "para1": "More than anything, we want each of you to feel comfortable, look your best and, above all, feel like yourself on our special day.",
+    "para2":"To mark the occasion and out of respect for the church ceremony, we kindly ask you to wear formal attire. For women, we ask for a cocktail dress, and for men, a jacket and tie.",
+    "para3":"We'd love you to wear your favourite colours, the ones that suit you and make you feel good. We just ask that you avoid especially bright colours and neon shades.",
+    "para4":"Below are a few colours we love and think would be lovely for the occasion. They're just here for inspiration! There's no need to stick to this palette. Feel free to choose whichever colour feels most like you.",
+    "para5":"What matters most to us is having you by our side and sharing this day with you. 🤍"
   }
 }
