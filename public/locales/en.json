@@ -6,7 +6,7 @@
     "rsvp": "RSVP",
     "faq": "FAQ",
     "gifts": "Gifts",
-    "story": "Our Story",
+    "story": "Our Story 🤍",
     "saveTheDateLabel": "Save the date",
     "saveTheDateValue": "16.07.27"
   },
@@ -75,10 +75,17 @@
     "bankInfoIntro": "Thank you for thinking of us! Here are our bank details:"
   },
   "story": {
-    "paragraph1": "Lisa and Francesco’s story began six years ago, almost by chance. One day, Francesco walked into the café where Lisa was working part-time while studying, accompanied by a friend. Neither of them knew that such an ordinary moment would become the beginning of something so special.",
-    "paragraph2": "Over the years, they have grown side by side: graduating, finding their dream careers, and building a life filled with shared experiences, laughter, love, and mutual trust. Along the way, their little family grew too, when they became the proud parents of their beautiful cat, Akira, who quickly became a very special part of their life together.",
-    "paragraph3": "Through every new chapter, they have continued to choose and support one another, creating a relationship that feels both like home and an adventure.",
-    "paragraph4":"Six years later, with Akira by their side, they are ready for their most beautiful chapter yet: becoming husband and wife."
-
+    "paragraph1": "It all started six years ago with a coffee. Francesco walked into the café where Lisa was working part-time during her studies, and let's just say he ended up getting a little more than he came for!",
+    "paragraph2": "Fast forward six years, and a lot has happened. We've graduated, started our dream careers, made countless memories, laughed a lot, and built a life together. Somewhere along the way, we also became proud cat parents to Akira, who now pretty much runs the household.",
+    "paragraph3": "From that first coffee to everything we've shared since, it's been quite the adventure. And now, with Akira's approval, we're getting ready for our next big chapter: getting married!",
+    "paragraph4": "We can't wait to celebrate it with all of you! 🥂"
+  },
+  "dresscode": {
+    "title": "Dress Code",
+    "para1": "Il nostro desiderio più grande è che, in questo giorno così speciale, ognuno di voi possa sentirsi a proprio agio, bello e soprattutto sé stesso.",
+    "para2":"Per celebrare insieme questo momento, e nel rispetto della cerimonia in chiesa, vi chiediamo di scegliere un abbigliamento formale: un abito da cocktail per le donne e giacca e cravatta per gli uomini.",
+    "para3":"Ci piacerebbe che indossaste i colori che più vi piacciono, quelli che vi fanno sentire bene e vi valorizzano. Vi chiediamo soltanto una piccola attenzione: evitare colori particolarmente accesi e le tonalità fluorescenti.",
+    "para4":"Qui sotto abbiamo raccolto alcuni colori che ci piacciono particolarmente e che immaginiamo bene per questa giornata.Prendeteli come un'ispirazione, non come una regola! Non è necessario scegliere uno di questi colori: sentitevi liberi di trovare quello che più vi rappresenta.",
+    "para5":"Alla fine, ciò che conta davvero per noi è avervi accanto e condividere questa giornata con voi. 🤍"
   }
 }

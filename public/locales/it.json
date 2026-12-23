@@ -12,9 +12,10 @@
   },
   "rsvp": {
     "title": "Riservazione",
-    "loading": "Loading invitation...",
-    "invitationSearch": "Find your invite",
-    "missingCode": "No invitation code was provided.",
+    "welcome": "Benvenuti, {name}!",
+    "loading": "Cercando l'invito...",
+    "invitationSearch": "Trova il tuo invito",
+    "missingCode": "Nessun codice di invito è stato fornito.",
     "enterCode": "Inserisci il tuo codice di invito",
     "submitCode": "Visualizza invito",
     "backToSite": "Torna al sito",
