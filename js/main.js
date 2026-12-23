@@ -62,7 +62,7 @@ if (donationArea && donationButton && bankInfo) {
   donationButton.addEventListener('click', () => {
     donationClicks += 1
 
-    if (donationClicks >= 5) {
+    if (donationClicks >= 3) {
       bankInfo.hidden = false
       donationButton.hidden = true
       return
